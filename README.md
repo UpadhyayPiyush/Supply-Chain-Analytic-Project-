@@ -137,7 +137,7 @@ This segmentation helped identify high-value products with stable demand and low
 ![Business Performance](https://github.com/UpadhyayPiyush/Supply-Chain-Analytic-Project-/blob/main/Visuals/Img2.png)
 
 ### Inventory Management Dashboard
-![Inventory Management)(https://github.com/UpadhyayPiyush/Supply-Chain-Analytic-Project-/blob/main/Visuals/Img3.png)
+![Inventory Management](https://github.com/UpadhyayPiyush/Supply-Chain-Analytic-Project-/blob/main/Visuals/Img3.png)
 
 ### Shipment Management Dashboard
 ![Shipment Management](https://github.com/UpadhyayPiyush/Supply-Chain-Analytic-Project-/blob/main/Visuals/Img4.png)
